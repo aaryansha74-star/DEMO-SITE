@@ -21,6 +21,7 @@ dependencies:
   image: ^4.15.1
   archive: ^4.8.3
   xml: ^7.4.0
+  supabase_flutter: ^2.18.6
 
 dev_dependencies:
   flutter_test:
